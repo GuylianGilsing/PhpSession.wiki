@@ -31,3 +31,13 @@ $session = Session::getExisting('my_awesome_session');
 $session->setData("some new data....");
 $session->update();
 ```
+
+## Deleting a session
+To delete a session, you can retrieve it and call the `delete()` method:
+```php
+<?php
+use GuylianGilsing\PhpSession\Session;
+
+$session = Session::getExisting('my_awesome_session');
+$session->delete();
+```
