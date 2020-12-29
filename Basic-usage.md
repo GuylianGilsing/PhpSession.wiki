@@ -20,3 +20,14 @@ use GuylianGilsing\PhpSession\Session;
 
 $session = Session::getExisting('my_awesome_session');
 ```
+
+## Updating an already existing session
+To update an already existing session, you can retrieve it and use the `update()` method:
+```php
+<?php
+use GuylianGilsing\PhpSession\Session;
+
+$session = Session::getExisting('my_awesome_session');
+$session->setData("some new data....");
+$session->update();
+```
