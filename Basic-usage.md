@@ -1,4 +1,3 @@
-# Basic usage
 PhpSession provides a simple syntax that will enable you to write session code in a more clear and understandable way.
 
 ## Creating a session
