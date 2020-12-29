@@ -1,5 +1,3 @@
-PhpSession provides a simple syntax that will enable you to write session code in a more clear and understandable way.
-
 ## Creating a session
 To create a session you can instantiate a new session object, fill it with data, and create it:
 ```php
